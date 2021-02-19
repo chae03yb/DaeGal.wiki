@@ -5,11 +5,11 @@
 ------------------------------
 # 명령어 목록
 
-* [invite]()
-* [ping]()
-* [sleep]()
-* [curVersion]()
-* [notice]()
+* [invite](https://github.com/chae03yb/DaeGal/wiki/Bot#invite)
+* [ping](https://github.com/chae03yb/DaeGal/wiki/Bot#ping)
+* [sleep](https://github.com/chae03yb/DaeGal/wiki/Bot#sleep)
+* [curVersion](https://github.com/chae03yb/DaeGal/wiki/Bot#curversion)
+* [notice](https://github.com/chae03yb/DaeGal/wiki/Bot#notice)
 
 ------------------------------
 # invite
