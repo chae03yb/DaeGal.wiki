@@ -3,9 +3,9 @@
 문서를 관리하는 명령어 카테고리입니다
 
 # 명령어 목록
-* [memo]()
-* [help]()
-* [changelog]()
+* [memo](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs#memo)
+* [help](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs#help)
+* [changelog](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs#changelog)
 
 ------------------------------
 # memo
