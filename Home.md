@@ -3,6 +3,18 @@
 
 이곳에서는 봇에 관련된 정보를 담아 봇을 쉽게 사용할 수 있도록 합니다
 
+# 카테고리 목록
+list
+---------------------------------------
+1. [Bot](https://github.com/chae03yb/DaeGal/wiki/Main#bot)
+2. [Docs](https://github.com/chae03yb/DaeGal/wiki/Main#docs)
+3. [ErrorHandler](https://github.com/chae03yb/DaeGal/wiki/Main#errorhandler)
+4. [Game](https://github.com/chae03yb/DaeGal/wiki/Main#game)
+5. [Guild](https://github.com/chae03yb/DaeGal/wiki/Main#guild)
+6. [GuildUser](https://github.com/chae03yb/DaeGal/wiki/Main#guilduser)
+7. [Main](https://github.com/chae03yb/DaeGal/wiki/Main#main)
+8. [Others](https://github.com/chae03yb/DaeGal/wiki/Main#others)
+9. [User](https://github.com/chae03yb/DaeGal/wiki/Main#user)
 
 # 모듈 목록
 Bot
