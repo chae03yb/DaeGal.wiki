@@ -25,6 +25,7 @@ https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Bot
 ---------------------------------------
 ### Docs
 Docs 모듈 페이지:
+https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs
 
 도움말, 메모 등 문서에 관한 명령어를 모아둔 모듈입니다
 
