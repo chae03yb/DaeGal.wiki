@@ -4,8 +4,6 @@
 이곳에서는 봇에 관련된 정보를 담아 봇을 쉽게 사용할 수 있도록 합니다
 
 # 카테고리 목록
-list
----------------------------------------
 1. [Bot](https://github.com/chae03yb/DaeGal/wiki#bot)
 2. [Docs](https://github.com/chae03yb/DaeGal/wiki#docs)
 3. [ErrorHandler](https://github.com/chae03yb/DaeGal/wiki#errorhandler)
@@ -17,7 +15,7 @@ list
 9. [User](https://github.com/chae03yb/DaeGal/wiki#user)
 
 # 모듈 목록
----------------------------------------
+
 ### Bot
 Bot 모듈 페이지:
 https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Bot
