@@ -6,15 +6,15 @@
 # 카테고리 목록
 list
 ---------------------------------------
-1. [Bot](https://github.com/chae03yb/DaeGal/wiki/Main#bot)
-2. [Docs](https://github.com/chae03yb/DaeGal/wiki/Main#docs)
-3. [ErrorHandler](https://github.com/chae03yb/DaeGal/wiki/Main#errorhandler)
-4. [Game](https://github.com/chae03yb/DaeGal/wiki/Main#game)
-5. [Guild](https://github.com/chae03yb/DaeGal/wiki/Main#guild)
-6. [GuildUser](https://github.com/chae03yb/DaeGal/wiki/Main#guilduser)
-7. [Main](https://github.com/chae03yb/DaeGal/wiki/Main#main)
-8. [Others](https://github.com/chae03yb/DaeGal/wiki/Main#others)
-9. [User](https://github.com/chae03yb/DaeGal/wiki/Main#user)
+1. [Bot](https://github.com/chae03yb/DaeGal/wiki#bot)
+2. [Docs](https://github.com/chae03yb/DaeGal/wiki#docs)
+3. [ErrorHandler](https://github.com/chae03yb/DaeGal/wiki#errorhandler)
+4. [Game](https://github.com/chae03yb/DaeGal/wiki#game)
+5. [Guild](https://github.com/chae03yb/DaeGal/wiki#guild)
+6. [GuildUser](https://github.com/chae03yb/DaeGal/wiki#guilduser)
+7. [Main](https://github.com/chae03yb/DaeGal/wiki#main)
+8. [Others](https://github.com/chae03yb/DaeGal/wiki#others)
+9. [User](https://github.com/chae03yb/DaeGal/wiki#user)
 
 # 모듈 목록
 Bot
