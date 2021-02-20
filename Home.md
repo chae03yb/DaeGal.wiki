@@ -32,6 +32,7 @@ https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs
 ---------------------------------------
 ### ErrorHandler
 ErrorHandler 모듈 페이지:
+https://github.com/chae03yb/DaeGal/wiki/Command-Category:-ErrorHandler
 
 오류를 처리하는 모듈입니다
 
