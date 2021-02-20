@@ -3,7 +3,7 @@
 
 이곳에서는 봇에 관련된 정보를 담아 봇을 쉽게 사용할 수 있도록 합니다
 
-# 카테고리 목록
+# 카테고리 바로가기
 1. [Bot](https://github.com/chae03yb/DaeGal/wiki#bot)
 2. [Docs](https://github.com/chae03yb/DaeGal/wiki#docs)
 3. [ErrorHandler](https://github.com/chae03yb/DaeGal/wiki#errorhandler)
@@ -14,60 +14,57 @@
 8. [Others](https://github.com/chae03yb/DaeGal/wiki#others)
 9. [User](https://github.com/chae03yb/DaeGal/wiki#user)
 
-# 모듈 목록
+# 카테고리 목록
 
 ### Bot
-Bot 모듈 페이지:
-https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Bot
+[바로가기](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Bot)
 
 봇에 관한 명령어를 모아둔 모듈입니다
 
 ---------------------------------------
 ### Docs
-Docs 모듈 페이지:
-https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs
+[바로가기](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Docs)
 
 도움말, 메모 등 문서에 관한 명령어를 모아둔 모듈입니다
 
 ---------------------------------------
 ### ErrorHandler
-ErrorHandler 모듈 페이지:
-https://github.com/chae03yb/DaeGal/wiki/Command-Category:-ErrorHandler
+[바로가기](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-ErrorHandler)
 
 오류를 처리하는 모듈입니다
 
 ---------------------------------------
 ### Game
-Game 모듈 페이지:
+[바로가기](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Game)
 
 간단한 오락거리들을 포함한 모듈입니다
 
 ---------------------------------------
 ### Guild
-Guild 모듈 페이지:
+[바로가기]()
 
 서버를 관리하는 모듈입니다
 
 ---------------------------------------
 ### GuildUser
-GuildUser 모듈 페이지:
+[바로가기]()
 
 서버의 사용자들을 관리하는 모듈입니다
 
 ---------------------------------------
 ### Main
-Main 모듈 페이지:
+[바로가기]()
 
 봇의 핵심 기능을 포함한 모듈입니다
 
 ---------------------------------------
 ### Others
-Others 모듈 페이지:
+[바로가기]()
 
 그 외 기타 기능들을 모아둔 모듈입니다
 
 ---------------------------------------
 ### User
-User 모듈 페이지:
+[바로가기]()
 
 프로필 등 사용자만의 기능을 사용할 수 있게 하는 모듈입니다
