@@ -4,13 +4,13 @@
 
 # 명령어 목록
 
-* ~~[setPunishRole]()~~     **[Deprecated]**
-* ~~[setMemberRole]()~~     **[Deprecated]**
-* ~~[setBotRole]()~~        **[Deprecated]**
-* ~~[setWelcomeMessage]()~~ **[Deprecated]**
-* ~~[setWelcomeChannel]()~~ **[Deprecated]**
-* ~~[setNoticeChannel]()~~  **[Deprecated]**
-* [clear]()
+* ~~[setPunishRole](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setpunishrole)~~     **[Deprecated]**
+* ~~[setMemberRole](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setmemberrole)~~     **[Deprecated]**
+* ~~[setBotRole](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setbotrole)~~        **[Deprecated]**
+* ~~[setWelcomeMessage](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setwelcomemessage)~~ **[Deprecated]**
+* ~~[setWelcomeChannel](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setwelcomechannel)~~ **[Deprecated]**
+* ~~[setNoticeChannel](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setnoticechannel)~~  **[Deprecated]**
+* [clear](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#clear)
 * [출석]()
 
 ------------------------------
