@@ -4,9 +4,9 @@
 
 # 명령어 목록
 
-* [dice]()
-* [random]()
-* [choice]()
+* [dice](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Game#dice)
+* [random](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Game#random)
+* [choice](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Game#choice)
 
 ------------------------------
 # dice
