@@ -4,12 +4,12 @@
 
 # 명령어 목록
 
-* ~~[setPunishRole]()~~ **[Deprecated]**
-* ~~[setMemberRole]()~~ **[Deprecated]**
-* ~~[setBotRole]()~~ **[Deprecated]**
+* ~~[setPunishRole]()~~     **[Deprecated]**
+* ~~[setMemberRole]()~~     **[Deprecated]**
+* ~~[setBotRole]()~~        **[Deprecated]**
 * ~~[setWelcomeMessage]()~~ **[Deprecated]**
 * ~~[setWelcomeChannel]()~~ **[Deprecated]**
-* ~~[setNoticeChannel]()~~ **[Deprecated]**
+* ~~[setNoticeChannel]()~~  **[Deprecated]**
 * [clear]()
 * [출석]()
 
