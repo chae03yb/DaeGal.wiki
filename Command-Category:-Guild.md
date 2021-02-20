@@ -11,7 +11,7 @@
 * ~~[setWelcomeChannel](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setwelcomechannel)~~ **[Deprecated]**
 * ~~[setNoticeChannel](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#setnoticechannel)~~  **[Deprecated]**
 * [clear](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#clear)
-* [출석]()
+* [출석](https://github.com/chae03yb/DaeGal/wiki/Command-Category:-Guild#%EC%B6%9C%EC%84%9D)
 
 ------------------------------
 # setPunishRole
