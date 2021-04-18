@@ -12,6 +12,8 @@
 6. [Main](#Main)
 7. [Others](#Others)
 8. [User](#User)
+9. [Get](#Get)
+10. [Set](#Set)
 
 # 카테고리 목록
 
