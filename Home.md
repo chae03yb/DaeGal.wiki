@@ -3,7 +3,7 @@
 
 이곳에서는 봇에 관련된 정보를 담아 봇을 쉽게 사용할 수 있도록 합니다
 
-# 카테고리 바로가기
+# 명령어 카테고리 목록
 1. [Bot](#Bot)
 2. [Docs](#Docs)
 3. [Game](#Game)
@@ -15,8 +15,11 @@
 9. [Get](#Get)
 10. [Set](#Set)
 
-# 카테고리 목록
+# 기타 도움말
+* [도움말 보는 법](#도움말-보는-법)
+---------------------------------------
 
+#명령어 카테고리
 ### Bot
 [바로가기](https://github.com/chae03yb/DaeGal/wiki/Category:-Bot)
 
@@ -73,3 +76,8 @@
 [바로가기](https://github.com/chae03yb/DaeGal/wiki/Category:-Set)
 
 설정을 저장합니다
+---------------------------------------
+# 기타 도움말
+
+### 도움말 보는 법
+* [바로가기](https://github.com/chae03yb/DaeGal/wiki/Help:-view)
