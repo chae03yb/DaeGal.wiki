@@ -66,16 +66,19 @@
 [바로가기](https://github.com/chae03yb/DaeGal/wiki/Category:-User)
 
 프로필 등 사용자만의 기능을 사용할 수 있게 하는 모듈입니다
+
 ---------------------------------------
 ### Get
 [바로가기](https://github.com/chae03yb/DaeGal/wiki/Category:-Get)
 
 설정/정보 등을 확인합니다
+
 ---------------------------------------
 ### Set
 [바로가기](https://github.com/chae03yb/DaeGal/wiki/Category:-Set)
 
 설정을 저장합니다
+
 ---------------------------------------
 # 기타 도움말
 
